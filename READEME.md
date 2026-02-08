@@ -3,8 +3,6 @@
 
 A high-performance, constant-product Automated Market Maker (AMM) implemented natively on Solana using Rust. Inspired by Uniswap v2/v3, but optimized for Solana's account model, parallel execution, and CPI mechanics—**not** a direct port from EVM chains. This project demonstrates deep Solana expertise, including PDA-derived authorities, SPL token integrations, and manual handling of swaps without reentrancy guards.
 
-![Solana AMM Diagram](https://via.placeholder.com/800x400?text=Pool+Account+Structure+Diagram)  
-*(Replace with an actual diagram of PDA vaults, token accounts, and CPI flows—use tools like Draw.io or Lucidchart.)*
 
 ## Key Features
 - **Constant-Product Pools**: x * y = k invariant for token swaps, with LP fees (e.g., 0.3%).
